@@ -380,7 +380,7 @@ Fingerprint:
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 # Clone and build
-git clone https://github.com/yourusername/omnishell.git
+git clone https://github.com/SagheerAkram/OmniShell.git
 cd omnishell
 cargo build --release
 ```
@@ -446,7 +446,6 @@ cargo build --release
 
 ## 📞 Project Links
 
-- **Repository**: `C:\Users\Sagheer\Desktop\project\OmniShell`
 - **Documentation**: See README.md, INSTALL.md, COMMANDS.md
 - **License**: MIT (see LICENSE)
 
@@ -472,6 +471,6 @@ This is a **legendary foundation** for a privacy-focused, secure messaging appli
 
 ---
 
-*Last Updated: 2024-12-14*  
+*Last Updated: 2025-12-16*  
 *Build: PRODUCTION READY*  
 *Phases Complete: 1, 2, 3, 7, 8, 9 ✅*
